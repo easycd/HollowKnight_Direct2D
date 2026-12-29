@@ -32,6 +32,10 @@
 - **UI 및 연출:** 체력 아이콘, HUD, Soul 이미지, 이동·공격·회복 이펙트, 보스 등장 연출.
 - **개발용 도구:** 그리드와 Collider 디버그 메시, 컴퓨트 셰이더 실험 장면.
 
+## 시스템 아키텍처
+
+![HollowKnight_Direct2D 시스템 아키텍처](docs/architecture.png)
+
 ## 프로젝트 구조
 
 ```text
